@@ -1,0 +1,789 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#2563eb" />
+
+  <title>IoTWonders — Custom IoT, Embedded Systems, PCB Design & Manufacturing</title>
+  <meta name="description" content="IoTWonders builds intelligent IoT products from concept to manufacturing — embedded systems, PCB design, firmware development, AI, industrial automation, cloud integration and electronics manufacturing for startups and enterprises." />
+  <meta name="keywords" content="IoT Product Development, Embedded Systems, PCB Design, Firmware Development, Industrial Automation, Hardware Design, ESP32 Development, STM32 Development, Custom Electronics, Rapid Prototyping, IoT Manufacturing, Edge AI, LoRa Development, BLE Development, AIoT" />
+  <meta name="author" content="IoTWonders" />
+  <link rel="canonical" href="https://www.iotwonders.com/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="IoTWonders — Transforming Ideas into Intelligent Products" />
+  <meta property="og:description" content="Custom IoT solutions from concept to manufacturing. Embedded systems, PCB design, firmware, AI, industrial automation and cloud." />
+  <meta property="og:url" content="https://www.iotwonders.com/" />
+  <meta property="og:image" content="https://www.iotwonders.com/assets/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="IoTWonders — Transforming Ideas into Intelligent Products" />
+  <meta name="twitter:description" content="Custom IoT solutions from concept to manufacturing." />
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%232563eb'/%3E%3Cstop offset='1' stop-color='%237c3aed'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='url(%23g)'/%3E%3Ccircle cx='16' cy='16' r='4' fill='white'/%3E%3Ccircle cx='16' cy='6' r='2' fill='white'/%3E%3Ccircle cx='16' cy='26' r='2' fill='white'/%3E%3Ccircle cx='6' cy='16' r='2' fill='white'/%3E%3Ccircle cx='26' cy='16' r='2' fill='white'/%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+
+  <!-- Schema.org -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "IoTWonders",
+    "url": "https://www.iotwonders.com",
+    "logo": "https://www.iotwonders.com/assets/logo.png",
+    "slogan": "Transforming Ideas into Intelligent Products",
+    "description": "Custom IoT, embedded systems, PCB design, firmware development, industrial automation and electronics manufacturing.",
+    "email": "hello@iotwonders.com",
+    "telephone": "+1-000-000-0000",
+    "sameAs": [
+      "https://www.linkedin.com/company/iotwonders",
+      "https://github.com/iotwonders",
+      "https://www.youtube.com/@iotwonders"
+    ]
+  }
+  </script>
+</head>
+<body>
+
+<!-- Loader -->
+<div id="loader"><div class="loader-ring" role="status" aria-label="Loading"></div></div>
+<!-- Scroll progress -->
+<div id="progress"></div>
+
+<!-- ============ NAVIGATION ============ -->
+<header class="nav">
+  <div class="container nav-inner">
+    <a href="#home" class="logo" aria-label="IoTWonders home">
+      <span class="logo-mark">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="3" r="1.4" fill="currentColor"/><circle cx="12" cy="21" r="1.4" fill="currentColor"/><circle cx="3" cy="12" r="1.4" fill="currentColor"/><circle cx="21" cy="12" r="1.4" fill="currentColor"/><path d="M12 6v3M12 15v3M6 12h3M15 12h3"/></svg>
+      </span>
+      IoT<span class="gradient-text">Wonders</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#services">Services</a>
+      <a href="#solutions">Solutions</a>
+      <a href="#industries">Industries</a>
+      <a href="#technologies">Technologies</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#process">Process</a>
+      <a href="#about">About</a>
+      <a href="#blog">Blog</a>
+      <a href="#careers">Careers</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="icon-btn" id="searchToggle" aria-label="Search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+      </button>
+      <button class="icon-btn" data-theme-toggle aria-label="Toggle dark mode">
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4 12H2M22 12h-2M5 5l1.5 1.5M17.5 17.5 19 19M19 5l-1.5 1.5M6.5 17.5 5 19"/></svg>
+      </button>
+      <a href="#contact" class="btn btn-primary quote-btn-nav" data-modal-open="quoteModal">Get Quote</a>
+      <button class="icon-btn hamburger" id="hamburger" aria-label="Open menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile drawer -->
+<div class="drawer" id="drawer">
+  <button class="icon-btn drawer-close" id="drawerClose" aria-label="Close menu">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg>
+  </button>
+  <a href="#services">Services</a>
+  <a href="#solutions">Solutions</a>
+  <a href="#industries">Industries</a>
+  <a href="#technologies">Technologies</a>
+  <a href="#portfolio">Portfolio</a>
+  <a href="#process">Process</a>
+  <a href="#about">About</a>
+  <a href="#blog">Blog</a>
+  <a href="#careers">Careers</a>
+  <a href="#contact">Contact</a>
+  <a href="#contact" class="btn btn-primary" data-modal-open="quoteModal">Get Instant Quote</a>
+</div>
+
+<main>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="home">
+  <canvas id="particles" aria-hidden="true"></canvas>
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <span class="hero-badge reveal"><span class="pulse-dot"></span> Concept → Firmware → Cloud → Manufacturing</span>
+      <h1 class="reveal" data-delay="1">Building <span class="gradient-text">Intelligent IoT Products</span> from Concept to Manufacturing</h1>
+      <p class="lead reveal" data-delay="2">We design hardware, develop firmware, build cloud platforms, manufacture electronics, and deliver complete IoT ecosystems for startups and enterprises.</p>
+      <div class="hero-cta reveal" data-delay="3">
+        <a href="#contact" class="btn btn-primary btn-lg" data-modal-open="quoteModal">Start Your Project</a>
+        <a href="#contact" class="btn btn-ghost btn-lg" data-modal-open="consultModal">Schedule Consultation</a>
+      </div>
+      <div class="hero-trust reveal" data-delay="4">
+        <span class="stars">★★★★★</span>
+        <span>Trusted by 50+ companies across 15+ industries</span>
+      </div>
+    </div>
+
+    <div class="hero-visual" aria-hidden="true">
+      <div class="orbit-ring"></div>
+      <div class="device-card dc1" data-tilt>
+        <div class="dc-top">
+          <span class="dc-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 2v2M15 2v2M9 20v2M15 20v2M2 9h2M2 15h2M20 9h2M20 15h2"/></svg></span>
+          <div><h4>Edge Gateway</h4><small>ESP32 · LoRa · MQTT</small></div>
+        </div>
+        <div class="dc-bar"><i style="width:82%"></i></div>
+      </div>
+      <div class="device-card dc2" data-tilt>
+        <div class="dc-top">
+          <span class="dc-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 10h-1.3a7 7 0 1 0-13.4 3"/><path d="M13 22H6a4 4 0 0 1 0-8h.5"/><circle cx="17" cy="17" r="4"/></svg></span>
+          <div><h4>Cloud Telemetry</h4><small>Live · 100K devices</small></div>
+        </div>
+        <div class="dc-bar"><i style="width:64%"></i></div>
+      </div>
+      <div class="device-card dc3" data-tilt>
+        <div class="dc-top">
+          <span class="dc-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"/><path d="M5 11a7 7 0 0 0 14 0M12 18v4"/></svg></span>
+          <div><h4>AI Vision Node</h4><small>Edge inference · 30 FPS</small></div>
+        </div>
+        <div class="dc-bar"><i style="width:91%"></i></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TRUSTED-BY MARQUEE ============ -->
+<div class="marquee" aria-label="Technologies we work with">
+  <p class="marquee-label">Powered by industry-leading platforms</p>
+  <div class="marquee-track">
+    <span>ESP32</span><span>STM32</span><span>AWS IoT</span><span>Azure</span><span>Nordic</span><span>NXP</span><span>LoRaWAN</span><span>TensorFlow</span><span>Raspberry Pi</span>
+    <span>ESP32</span><span>STM32</span><span>AWS IoT</span><span>Azure</span><span>Nordic</span><span>NXP</span><span>LoRaWAN</span><span>TensorFlow</span><span>Raspberry Pi</span>
+  </div>
+</div>
+
+<!-- ============ STATS ============ -->
+<section class="stats" aria-label="Company statistics">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat reveal"><div class="num gradient-text"><span data-count="100" data-suffix="+">0</span></div><div class="lbl">Projects Completed</div></div>
+      <div class="stat reveal" data-delay="1"><div class="num gradient-text"><span data-count="50" data-suffix="+">0</span></div><div class="lbl">Happy Clients</div></div>
+      <div class="stat reveal" data-delay="2"><div class="num gradient-text"><span data-count="15" data-suffix="+">0</span></div><div class="lbl">Industries Served</div></div>
+      <div class="stat reveal" data-delay="3"><div class="num gradient-text"><span data-count="5" data-suffix="+">0</span></div><div class="lbl">Years Experience</div></div>
+      <div class="stat reveal" data-delay="4"><div class="num gradient-text"><span data-count="100" data-suffix="K+">0</span></div><div class="lbl">Devices Connected</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section id="services">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">What we do</span>
+      <h2>End-to-End <span class="gradient-text">IoT & Electronics</span> Services</h2>
+      <p>From the first schematic to mass production, we own the full engineering stack so you ship a production-ready product faster.</p>
+    </div>
+
+    <div class="grid g-3">
+      <!-- Embedded -->
+      <article class="card reveal" data-tilt>
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="5" width="14" height="14" rx="2"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M1 9h3M1 15h3M20 9h3M20 15h3"/><rect x="9" y="9" width="6" height="6" rx="1"/></svg></span>
+        <h3>Embedded Systems Development</h3>
+        <p>Robust firmware and board bring-up on the world's leading MCUs and SoCs.</p>
+        <div class="tag-row"><span class="tag">STM32</span><span class="tag">ESP32</span><span class="tag">AVR</span><span class="tag">PIC</span><span class="tag">ARM Cortex</span><span class="tag">Embedded Linux</span></div>
+      </article>
+      <!-- Hardware -->
+      <article class="card reveal" data-delay="1" data-tilt>
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="M8 4v4M16 4v4M8 16v4M16 16v4M4 8h4M4 16h4M16 8h4M16 16h4"/><circle cx="12" cy="12" r="2"/></svg></span>
+        <h3>Hardware & PCB Design</h3>
+        <p>Manufacturable multilayer boards optimised for signal integrity, power and cost.</p>
+        <div class="tag-row"><span class="tag">Custom PCB</span><span class="tag">Multilayer</span><span class="tag">High-Speed</span><span class="tag">RF PCB</span><span class="tag">Power</span><span class="tag">Schematic</span></div>
+      </article>
+      <!-- Firmware -->
+      <article class="card reveal" data-delay="2" data-tilt>
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m8 6-6 6 6 6M16 6l6 6-6 6M14 4l-4 16"/></svg></span>
+        <h3>Firmware Development</h3>
+        <p>Real-time, low-power firmware with rock-solid communication stacks.</p>
+        <div class="tag-row"><span class="tag">RTOS</span><span class="tag">Bare Metal</span><span class="tag">Drivers</span><span class="tag">SPI/I2C</span><span class="tag">CAN/USB</span><span class="tag">BLE</span><span class="tag">LoRa</span><span class="tag">Zigbee</span></div>
+      </article>
+      <!-- IoT -->
+      <article class="card reveal" data-tilt>
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4M5 5l3 3M16 16l3 3M19 5l-3 3M8 16l-3 3"/></svg></span>
+        <h3>IoT Development</h3>
+        <p>Scalable device connectivity, provisioning and fleet management.</p>
+        <div class="tag-row"><span class="tag">AWS IoT</span><span class="tag">Azure IoT</span><span class="tag">MQTT</span><span class="tag">Node-RED</span><span class="tag">Edge</span><span class="tag">Device Mgmt</span></div>
+      </article>
+      <!-- Cloud -->
+      <article class="card reveal" data-delay="1" data-tilt>
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 10h-1.3a7 7 0 1 0-13.4 3A5 5 0 0 0 6 22h12a5 5 0 0 0 0-10z"/></svg></span>
+        <h3>Cloud Development</h3>
+        <p>Dashboards, APIs and analytics that turn device data into decisions.</p>
+        <div class="tag-row"><span class="tag">Dashboards</span><span class="tag">APIs</span><span class="tag">Databases</span><span class="tag">Real-time</span><span class="tag">Analytics</span></div>
+      </article>
+      <!-- Mobile -->
+      <article class="card reveal" data-delay="2" data-tilt>
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg></span>
+        <h3>Mobile Applications</h3>
+        <p>Cross-platform companion apps for setup, control and monitoring.</p>
+        <div class="tag-row"><span class="tag">Android</span><span class="tag">iOS</span><span class="tag">Flutter</span><span class="tag">React Native</span></div>
+      </article>
+      <!-- AI -->
+      <article class="card reveal" data-tilt>
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a3 3 0 0 0-3 3 3 3 0 0 0-3 3 3 3 0 0 0 0 6 3 3 0 0 0 3 3 3 3 0 0 0 6 0 3 3 0 0 0 3-3 3 3 0 0 0 0-6 3 3 0 0 0-3-3 3 3 0 0 0-3-3z"/><path d="M12 8v8M8 12h8"/></svg></span>
+        <h3>AI Solutions</h3>
+        <p>Edge and cloud AI — vision, prediction and voice, on-device or hybrid.</p>
+        <div class="tag-row"><span class="tag">Computer Vision</span><span class="tag">Machine Learning</span><span class="tag">Edge AI</span><span class="tag">Predictive</span><span class="tag">Voice</span></div>
+      </article>
+      <!-- Industrial -->
+      <article class="card reveal" data-delay="1" data-tilt>
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 20h20M4 20V8l6 4V8l6 4V8l4 3v9"/><path d="M8 20v-4M14 20v-4"/></svg></span>
+        <h3>Industrial Automation</h3>
+        <p>Connect legacy machines and modern controllers into unified systems.</p>
+        <div class="tag-row"><span class="tag">PLC</span><span class="tag">SCADA</span><span class="tag">Modbus</span><span class="tag">OPC UA</span><span class="tag">Gateways</span></div>
+      </article>
+      <!-- Manufacturing -->
+      <article class="card reveal" data-delay="2" data-tilt>
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21V8l6 4V8l6 4V8l6 4v9z"/><circle cx="7" cy="17" r="1"/><circle cx="12" cy="17" r="1"/><circle cx="17" cy="17" r="1"/></svg></span>
+        <h3>Manufacturing</h3>
+        <p>PCB assembly, testing and certification — from prototype to volume.</p>
+        <div class="tag-row"><span class="tag">PCBA</span><span class="tag">Functional Test</span><span class="tag">Assembly</span><span class="tag">QC</span><span class="tag">Packaging</span><span class="tag">Certification</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SOLUTIONS ============ -->
+<section id="solutions" class="stats">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Ready-to-adapt</span>
+      <h2>Turnkey <span class="gradient-text">IoT Solutions</span></h2>
+      <p>Accelerator platforms we tailor to your product — cutting months off your time to market.</p>
+    </div>
+    <div class="grid g-3">
+      <article class="card reveal"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg></span><h3>Smart Home Platform</h3><p>Connected lighting, energy, security and climate with voice and app control.</p></article>
+      <article class="card reveal" data-delay="1"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 20h20M5 20V9l5-3 5 3v11M9 20v-4h2v4"/></svg></span><h3>Industrial Monitoring</h3><p>Real-time machine health, OEE and predictive maintenance dashboards.</p></article>
+      <article class="card reveal" data-delay="2"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v8M6 6l6 4 6-4M4 22c2-6 4-8 8-8s6 2 8 8"/></svg></span><h3>Smart Agriculture</h3><p>Soil, weather and irrigation automation over LoRaWAN and NB-IoT.</p></article>
+      <article class="card reveal"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></span><h3>Remote Health Devices</h3><p>Medical-grade wearables and telemetry with secure data pipelines.</p></article>
+      <article class="card reveal" data-delay="1"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 2a15 15 0 0 1 0 20M2 12h20"/></svg></span><h3>Asset Tracking</h3><p>GPS + BLE location, geofencing and cold-chain monitoring for logistics.</p></article>
+      <article class="card reveal" data-delay="2"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2 3 14h7l-1 8 10-12h-7z"/></svg></span><h3>Smart Energy & Metering</h3><p>Smart meters, load control and grid-edge analytics for utilities.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ INDUSTRIES ============ -->
+<section id="industries">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Where we work</span>
+      <h2>Industries We <span class="gradient-text">Serve</span></h2>
+      <p>Deep domain expertise across the sectors driving the connected economy.</p>
+    </div>
+    <div class="ind-grid">
+      <div class="ind reveal"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></span><span>Smart Home</span></div>
+      <div class="ind reveal"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 20h20M5 20V9l5-3 5 3v11"/></svg></span><span>Industrial IoT</span></div>
+      <div class="ind reveal"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v8M4 22c2-6 4-8 8-8s6 2 8 8"/></svg></span><span>Agriculture</span></div>
+      <div class="ind reveal"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></span><span>Healthcare</span></div>
+      <div class="ind reveal"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3h18v13H3z"/><path d="M3 21h18"/></svg></span><span>Retail</span></div>
+      <div class="ind reveal"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 11l1.5-5h11L19 11M5 16h14v-5H5zM7 16v2M17 16v2"/></svg></span><span>Automotive</span></div>
+      <div class="ind reveal"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21V7l7-4v18M14 21V10l7-3v14M3 21h18"/></svg></span><span>Smart City</span></div>
+      <div class="ind reveal"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2 3 14h7l-1 8 10-12h-7z"/></svg></span><span>Energy</span></div>
+      <div class="ind reveal"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 7l10-4 10 4-10 4z"/><path d="M6 10v6l6 3 6-3v-6"/></svg></span><span>Education</span></div>
+      <div class="ind reveal"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 3h15v13H1zM16 8h4l3 3v5h-7"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></span><span>Logistics</span></div>
+      <div class="ind reveal"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M6 6l6 4 6-4"/><circle cx="12" cy="14" r="3"/></svg></span><span>Oil &amp; Gas</span></div>
+      <div class="ind reveal"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 4 6v6c0 5 3.5 8 8 10 4.5-2 8-5 8-10V6z"/></svg></span><span>Defense</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TECHNOLOGIES ============ -->
+<section id="technologies" class="stats">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Our stack</span>
+      <h2>Technologies &amp; <span class="gradient-text">Platforms</span></h2>
+      <p>We stay current so your product ships on proven, supported, scalable technology.</p>
+    </div>
+    <div class="tech-wrap reveal">
+      <span class="chip">ESP32</span><span class="chip">STM32</span><span class="chip">Arduino</span><span class="chip">Raspberry Pi</span><span class="chip">NXP</span><span class="chip">Nordic</span><span class="chip">TI</span><span class="chip">Microchip</span>
+      <span class="chip">LoRaWAN</span><span class="chip">BLE</span><span class="chip">WiFi</span><span class="chip">NB-IoT</span><span class="chip">5G</span><span class="chip">MQTT</span>
+      <span class="chip">AWS</span><span class="chip">Azure</span><span class="chip">Google Cloud</span>
+      <span class="chip">Python</span><span class="chip">C</span><span class="chip">C++</span><span class="chip">Embedded Linux</span><span class="chip">Node.js</span><span class="chip">React</span><span class="chip">Flutter</span>
+      <span class="chip">TensorFlow Lite</span><span class="chip">OpenCV</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROCESS ============ -->
+<section id="process">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">How we build</span>
+      <h2>Our Product <span class="gradient-text">Development Process</span></h2>
+      <p>A transparent, milestone-driven journey from idea to a maintained product in the field.</p>
+    </div>
+    <div class="timeline reveal">
+      <div class="timeline-track">
+        <div class="tl-step"><div class="tl-num">01</div><h4>Idea Discussion</h4><p>We listen, challenge and shape your concept into clear goals.</p></div>
+        <div class="tl-step"><div class="tl-num">02</div><h4>Requirement Analysis</h4><p>Functional, electrical and regulatory requirements captured.</p></div>
+        <div class="tl-step"><div class="tl-num">03</div><h4>Feasibility Study</h4><p>Technology, cost and risk validated before you commit.</p></div>
+        <div class="tl-step"><div class="tl-num">04</div><h4>Hardware Design</h4><p>Architecture, component selection and schematic capture.</p></div>
+        <div class="tl-step"><div class="tl-num">05</div><h4>PCB Layout</h4><p>Manufacturable, EMC-aware multilayer board design.</p></div>
+        <div class="tl-step"><div class="tl-num">06</div><h4>Firmware Development</h4><p>Drivers, protocols and application logic, fully tested.</p></div>
+        <div class="tl-step"><div class="tl-num">07</div><h4>Prototype</h4><p>Working units assembled, programmed and bench-verified.</p></div>
+        <div class="tl-step"><div class="tl-num">08</div><h4>Testing</h4><p>Functional, environmental and reliability validation.</p></div>
+        <div class="tl-step"><div class="tl-num">09</div><h4>Certification</h4><p>CE, FCC and safety compliance support.</p></div>
+        <div class="tl-step"><div class="tl-num">10</div><h4>Manufacturing</h4><p>Volume PCBA, assembly and quality control.</p></div>
+        <div class="tl-step"><div class="tl-num">11</div><h4>Deployment</h4><p>Provisioning, cloud onboarding and rollout.</p></div>
+        <div class="tl-step"><div class="tl-num">12</div><h4>Maintenance</h4><p>OTA updates, monitoring and lifecycle support.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHY CHOOSE US ============ -->
+<section id="about" class="stats">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Why IoTWonders</span>
+      <h2>An Engineering Partner You Can <span class="gradient-text">Rely On</span></h2>
+      <p>One accountable team from napkin sketch to the factory floor — no hand-offs, no finger-pointing.</p>
+    </div>
+    <div class="grid g-4">
+      <div class="card reveal"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg></span><h3>End-to-End Development</h3><p>Hardware, firmware, cloud and app under one roof.</p></div>
+      <div class="card reveal" data-delay="1"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2 3 14h7l-1 8 10-12h-7z"/></svg></span><h3>Rapid Prototyping</h3><p>Working proof-of-concept in weeks, not quarters.</p></div>
+      <div class="card reveal" data-delay="2"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 4 6v6c0 5 3.5 8 8 10 4.5-2 8-5 8-10V6z"/></svg></span><h3>Production-Ready Design</h3><p>Design-for-manufacture baked in from day one.</p></div>
+      <div class="card reveal" data-delay="3"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21V8l6 4V8l6 4V8l6 4v9z"/></svg></span><h3>Manufacturing Support</h3><p>Trusted assembly partners and supply-chain help.</p></div>
+      <div class="card reveal"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="7" r="4"/><path d="M2 21a7 7 0 0 1 14 0M16 3a4 4 0 0 1 0 8"/></svg></span><h3>Experienced Engineers</h3><p>Senior specialists across every discipline.</p></div>
+      <div class="card reveal" data-delay="1"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span><h3>Latest Technologies</h3><p>Edge AI, 5G, LoRaWAN and modern cloud native.</p></div>
+      <div class="card reveal" data-delay="2"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></span><h3>Affordable Pricing</h3><p>Startup-friendly models and transparent scopes.</p></div>
+      <div class="card reveal" data-delay="3"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2 3 14h7l-1 8 10-12h-7z"/></svg></span><h3>Fast Delivery</h3><p>Agile milestones and predictable timelines.</p></div>
+      <div class="card reveal"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 4 6v6c0 5 3.5 8 8 10 4.5-2 8-5 8-10V6z"/><path d="m9 12 2 2 4-4"/></svg></span><h3>Quality Assurance</h3><p>Rigorous testing and traceable QA at every stage.</p></div>
+      <div class="card reveal" data-delay="1"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20z"/></svg></span><h3>Global Support</h3><p>Distributed teams supporting products worldwide.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PORTFOLIO ============ -->
+<section id="portfolio">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Our work</span>
+      <h2>Featured <span class="gradient-text">Portfolio</span></h2>
+      <p>A selection of products we've engineered across industries and technologies.</p>
+    </div>
+    <div class="filters reveal" data-filter-group>
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="industrial">Industrial IoT</button>
+      <button class="filter-btn" data-filter="smarthome">Smart Home</button>
+      <button class="filter-btn" data-filter="medical">Medical</button>
+      <button class="filter-btn" data-filter="agri">Agriculture</button>
+      <button class="filter-btn" data-filter="automation">Automation</button>
+      <button class="filter-btn" data-filter="robotics">Robotics</button>
+      <button class="filter-btn" data-filter="ai">AI</button>
+      <button class="filter-btn" data-filter="wireless">Wireless</button>
+      <button class="filter-btn" data-filter="cloud">Cloud</button>
+    </div>
+    <div class="grid g-3">
+      <article class="card portfolio-card reveal" data-cat="industrial wireless cloud">
+        <div class="thumb"><div class="pattern"></div><svg class="art" viewBox="0 0 400 200"><g fill="none" stroke="rgba(255,255,255,.5)" stroke-width="2"><path d="M40 160h320M80 160V90h50v70M180 160V60h60v100M290 160V100h50v60"/><circle cx="105" cy="90" r="5" fill="#fff"/><circle cx="210" cy="60" r="5" fill="#fff"/><circle cx="315" cy="100" r="5" fill="#fff"/></g></svg></div>
+        <div class="body"><span class="cat">Industrial IoT</span><h3>Factory Machine Monitor</h3><p>Retrofit vibration & temperature sensing with predictive maintenance dashboards.</p><div class="tag-row"><span class="tag">STM32</span><span class="tag">LoRa</span><span class="tag">AWS IoT</span></div></div>
+      </article>
+      <article class="card portfolio-card reveal" data-cat="smarthome wireless">
+        <div class="thumb"><div class="pattern"></div><svg class="art" viewBox="0 0 400 200"><g fill="none" stroke="rgba(255,255,255,.5)" stroke-width="2"><path d="M120 130 200 70l80 60v50H120z"/><rect x="185" y="140" width="30" height="40" fill="#fff" opacity=".6"/></g></svg></div>
+        <div class="body"><span class="cat">Smart Home</span><h3>Smart Lighting Hub</h3><p>Matter-ready hub controlling 200+ nodes with app and voice integration.</p><div class="tag-row"><span class="tag">ESP32</span><span class="tag">BLE</span><span class="tag">Zigbee</span></div></div>
+      </article>
+      <article class="card portfolio-card reveal" data-cat="medical wireless cloud">
+        <div class="thumb"><div class="pattern"></div><svg class="art" viewBox="0 0 400 200"><path d="M40 100h60l20-40 30 80 25-60 20 40h140" fill="none" stroke="#fff" stroke-width="3"/></svg></div>
+        <div class="body"><span class="cat">Medical</span><h3>Wearable Vitals Monitor</h3><p>Continuous ECG & SpO₂ wearable with encrypted cloud telemetry.</p><div class="tag-row"><span class="tag">Nordic</span><span class="tag">BLE</span><span class="tag">Azure</span></div></div>
+      </article>
+      <article class="card portfolio-card reveal" data-cat="agri wireless">
+        <div class="thumb"><div class="pattern"></div><svg class="art" viewBox="0 0 400 200"><g fill="none" stroke="rgba(255,255,255,.6)" stroke-width="2"><path d="M200 150V80M200 100c-30 0-40-20-40-30 20 0 40 10 40 30zM200 100c30 0 40-20 40-30-20 0-40 10-40 30z"/><path d="M120 160h160"/></g></svg></div>
+        <div class="body"><span class="cat">Agriculture</span><h3>Smart Irrigation Controller</h3><p>Soil-moisture-driven valve automation over LoRaWAN across 500 acres.</p><div class="tag-row"><span class="tag">ESP32</span><span class="tag">LoRaWAN</span><span class="tag">Solar</span></div></div>
+      </article>
+      <article class="card portfolio-card reveal" data-cat="automation industrial">
+        <div class="thumb"><div class="pattern"></div><svg class="art" viewBox="0 0 400 200"><g fill="none" stroke="rgba(255,255,255,.6)" stroke-width="2"><circle cx="150" cy="100" r="35"/><circle cx="250" cy="100" r="25"/><path d="M150 65v-15M250 75V60"/></g></svg></div>
+        <div class="body"><span class="cat">Automation</span><h3>PLC Retrofit Gateway</h3><p>Modbus-to-cloud bridge modernising a 20-year-old production line.</p><div class="tag-row"><span class="tag">Modbus</span><span class="tag">OPC UA</span><span class="tag">Edge</span></div></div>
+      </article>
+      <article class="card portfolio-card reveal" data-cat="robotics ai">
+        <div class="thumb"><div class="pattern"></div><svg class="art" viewBox="0 0 400 200"><g fill="none" stroke="rgba(255,255,255,.6)" stroke-width="2"><rect x="160" y="70" width="80" height="60" rx="10"/><circle cx="185" cy="95" r="6" fill="#fff"/><circle cx="215" cy="95" r="6" fill="#fff"/><path d="M200 60v-15M175 130v20M225 130v20"/></g></svg></div>
+        <div class="body"><span class="cat">Robotics</span><h3>Autonomous Inspection Bot</h3><p>Edge-AI navigation robot for warehouse safety inspections.</p><div class="tag-row"><span class="tag">Jetson</span><span class="tag">OpenCV</span><span class="tag">ROS</span></div></div>
+      </article>
+      <article class="card portfolio-card reveal" data-cat="ai cloud">
+        <div class="thumb"><div class="pattern"></div><svg class="art" viewBox="0 0 400 200"><g fill="none" stroke="rgba(255,255,255,.6)" stroke-width="2"><rect x="140" y="60" width="120" height="80" rx="8"/><circle cx="200" cy="100" r="18"/><path d="M200 82v-12"/></g></svg></div>
+        <div class="body"><span class="cat">AI</span><h3>AI People-Counting Camera</h3><p>On-device analytics camera for retail footfall, GDPR-compliant.</p><div class="tag-row"><span class="tag">Edge AI</span><span class="tag">TF Lite</span><span class="tag">WiFi</span></div></div>
+      </article>
+      <article class="card portfolio-card reveal" data-cat="wireless industrial cloud">
+        <div class="thumb"><div class="pattern"></div><svg class="art" viewBox="0 0 400 200"><g fill="none" stroke="rgba(255,255,255,.6)" stroke-width="2"><circle cx="200" cy="120" r="6" fill="#fff"/><path d="M170 100a42 42 0 0 1 60 0M150 80a70 70 0 0 1 100 0"/></g></svg></div>
+        <div class="body"><span class="cat">Wireless</span><h3>NB-IoT Smart Meter</h3><p>Cellular utility meter with tamper detection and OTA firmware.</p><div class="tag-row"><span class="tag">NB-IoT</span><span class="tag">STM32</span><span class="tag">Cloud</span></div></div>
+      </article>
+      <article class="card portfolio-card reveal" data-cat="cloud smarthome">
+        <div class="thumb"><div class="pattern"></div><svg class="art" viewBox="0 0 400 200"><g fill="none" stroke="rgba(255,255,255,.6)" stroke-width="2"><path d="M240 110h-15a30 30 0 1 0-57 13 22 22 0 0 0 12 40h60a22 22 0 0 0 0-44z"/></g></svg></div>
+        <div class="body"><span class="cat">Cloud</span><h3>Fleet Management Portal</h3><p>Multi-tenant dashboard managing 100K+ connected devices in real time.</p><div class="tag-row"><span class="tag">React</span><span class="tag">Node.js</span><span class="tag">MQTT</span></div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CASE STUDY ============ -->
+<section id="case-studies" class="stats">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Proof of impact</span>
+      <h2>Case <span class="gradient-text">Study</span></h2>
+      <p>How we took a startup's cold-chain idea from sketch to 10,000 deployed units.</p>
+    </div>
+    <div class="card reveal" style="padding:0;overflow:hidden">
+      <div class="case">
+        <div class="cell"><h4>Problem</h4><p>A logistics startup was losing 8% of pharmaceutical shipments to undetected temperature excursions and had no live visibility.</p></div>
+        <div class="cell"><h4>Solution</h4><p>A rugged BLE + NB-IoT cold-chain tracker with a real-time cloud platform, geofencing and automated compliance reporting.</p></div>
+        <div class="cell"><h4>Hardware Used</h4><ul><li>STM32L4 low-power MCU</li><li>NB-IoT + BLE 5.0 module</li><li>Medical-grade temp/humidity sensors</li><li>Custom 4-layer PCB, IP67 enclosure</li></ul></div>
+        <div class="cell"><h4>Software Used</h4><ul><li>FreeRTOS firmware with OTA</li><li>AWS IoT Core + TimeStream</li><li>React dashboard &amp; REST APIs</li><li>Flutter companion app</li></ul></div>
+        <div class="cell"><h4>Results</h4><ul><li>Spoilage reduced from 8% to 0.4%</li><li>10,000 units deployed in 9 months</li><li>18-month battery life achieved</li></ul></div>
+        <div class="cell"><h4>Customer Benefits</h4><ul><li>$2.4M annual savings</li><li>Automated regulatory compliance</li><li>New premium service revenue line</li></ul></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MANUFACTURING CAPABILITY ============ -->
+<section id="manufacturing">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">From lab to line</span>
+      <h2>Manufacturing <span class="gradient-text">Capability</span></h2>
+      <p>A managed production flow that turns your validated design into shipped product.</p>
+    </div>
+    <div class="timeline reveal">
+      <div class="timeline-track">
+        <div class="tl-step" style="width:200px"><div class="tl-num">1</div><h4>PCB Fabrication</h4><p>2–16 layer boards, quick-turn to volume.</p></div>
+        <div class="tl-step" style="width:200px"><div class="tl-num">2</div><h4>SMT Assembly</h4><p>Fine-pitch, BGA and 0201 placement.</p></div>
+        <div class="tl-step" style="width:200px"><div class="tl-num">3</div><h4>Through-Hole</h4><p>Mixed-technology and connectors.</p></div>
+        <div class="tl-step" style="width:200px"><div class="tl-num">4</div><h4>Programming</h4><p>Firmware flashing &amp; provisioning.</p></div>
+        <div class="tl-step" style="width:200px"><div class="tl-num">5</div><h4>Testing</h4><p>ICT and functional test fixtures.</p></div>
+        <div class="tl-step" style="width:200px"><div class="tl-num">6</div><h4>Calibration</h4><p>Sensor trimming &amp; sign-off.</p></div>
+        <div class="tl-step" style="width:200px"><div class="tl-num">7</div><h4>Enclosure</h4><p>Injection moulding &amp; assembly.</p></div>
+        <div class="tl-step" style="width:200px"><div class="tl-num">8</div><h4>Packaging</h4><p>Retail &amp; bulk packaging.</p></div>
+        <div class="tl-step" style="width:200px"><div class="tl-num">9</div><h4>Shipping</h4><p>Global logistics &amp; fulfilment.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PRODUCT GALLERY ============ -->
+<section id="products" class="stats">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Off-the-shelf & custom</span>
+      <h2>Product <span class="gradient-text">Gallery</span></h2>
+      <p>Reference designs we adapt and rebrand to jump-start your product line.</p>
+    </div>
+    <div class="filters reveal" data-filter-group>
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="gateway">Gateways</button>
+      <button class="filter-btn" data-filter="sensor">Sensors</button>
+      <button class="filter-btn" data-filter="controller">Controllers</button>
+      <button class="filter-btn" data-filter="ai">AI</button>
+    </div>
+    <div class="grid g-4">
+      <article class="card reveal" data-cat="gateway"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="8" width="18" height="8" rx="2"/><path d="M7 12h.01M11 12h.01"/></svg></span><h3>IoT Gateway</h3><p>Multi-protocol edge gateway.</p></article>
+      <article class="card reveal" data-cat="sensor"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a4 4 0 0 0-4 4v6a4 4 0 0 0 8 0V6a4 4 0 0 0-4-4z"/></svg></span><h3>LoRa Devices</h3><p>Long-range low-power nodes.</p></article>
+      <article class="card reveal" data-cat="controller"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 8h8v8H8z"/></svg></span><h3>Industrial Controllers</h3><p>DIN-rail rugged controllers.</p></article>
+      <article class="card reveal" data-cat="sensor"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v4M12 18v4"/></svg></span><h3>BLE Sensors</h3><p>Compact wireless sensing.</p></article>
+      <article class="card reveal" data-cat="controller"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="4" width="12" height="16" rx="2"/><path d="M10 8h4"/></svg></span><h3>Smart Switches</h3><p>Wi-Fi/Matter relay modules.</p></article>
+      <article class="card reveal" data-cat="ai"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="3"/></svg></span><h3>AI Camera</h3><p>Edge-inference vision module.</p></article>
+      <article class="card reveal" data-cat="sensor"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="M4 9h16M9 9v11"/></svg></span><h3>Data Logger</h3><p>Multi-channel recording.</p></article>
+      <article class="card reveal" data-cat="controller"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><h3>Smart Meter</h3><p>Utility metering platform.</p></article>
+      <article class="card reveal" data-cat="controller"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="12" rx="2"/><path d="M2 19h20"/></svg></span><h3>Industrial Display</h3><p>HMI touch panels.</p></article>
+      <article class="card reveal" data-cat="sensor"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg></span><h3>Environmental Monitor</h3><p>Air quality & climate.</p></article>
+      <article class="card reveal" data-cat="gateway"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="10" r="3"/><path d="M12 2a8 8 0 0 0-8 8c0 5 8 12 8 12s8-7 8-12a8 8 0 0 0-8-8z"/></svg></span><h3>Asset Tracker</h3><p>GPS + BLE location tag.</p></article>
+      <article class="card reveal" data-cat="controller"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="3" width="14" height="18" rx="2"/><circle cx="12" cy="12" r="3"/></svg></span><h3>Access Control</h3><p>RFID/biometric entry.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIALS ============ -->
+<section id="testimonials">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Client voices</span>
+      <h2>What Our <span class="gradient-text">Clients Say</span></h2>
+      <p>Founders and engineering leaders who trusted us with their products.</p>
+    </div>
+    <div class="grid g-3">
+      <article class="card testi reveal"><div class="stars">★★★★★</div><p>"IoTWonders took our napkin sketch to a certified, shipping product in under a year. Their firmware team is world-class."</p><div class="who"><span class="avatar">AR</span><div><strong>Anita Rao</strong><small>CEO, AgriSense</small></div></div></article>
+      <article class="card testi reveal" data-delay="1"><div class="stars">★★★★★</div><p>"The only partner we found who could do hardware, cloud and manufacturing together. Communication was flawless."</p><div class="who"><span class="avatar">MK</span><div><strong>Marcus Klein</strong><small>CTO, Fleetly</small></div></div></article>
+      <article class="card testi reveal" data-delay="2"><div class="stars">★★★★★</div><p>"They de-risked our entire hardware roadmap. The feasibility study alone saved us six figures."</p><div class="who"><span class="avatar">JL</span><div><strong>Jessica Lin</strong><small>VP Product, MediWear</small></div></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section id="faq" class="stats">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Answers</span>
+      <h2>Frequently Asked <span class="gradient-text">Questions</span></h2>
+      <p>Everything you need to know before starting your IoT product journey.</p>
+    </div>
+    <div class="faq-list reveal">
+      <div class="faq-item"><button class="faq-q">What services does IoTWonders offer? <span class="plus">+</span></button><div class="faq-a"><p>We deliver end-to-end product engineering: hardware and PCB design, firmware, IoT connectivity, cloud platforms, mobile apps, AI, industrial automation and electronics manufacturing.</p></div></div>
+      <div class="faq-item"><button class="faq-q">Do you work with early-stage startups? <span class="plus">+</span></button><div class="faq-a"><p>Absolutely. A large share of our clients are startups. We offer flexible, milestone-based engagements and can help you reach a fundable prototype quickly.</p></div></div>
+      <div class="faq-item"><button class="faq-q">How long does a typical project take? <span class="plus">+</span></button><div class="faq-a"><p>A working prototype usually takes 8–16 weeks; a fully certified, production-ready product typically takes 6–12 months depending on complexity and certification needs.</p></div></div>
+      <div class="faq-item"><button class="faq-q">Can you help with manufacturing and mass production? <span class="plus">+</span></button><div class="faq-a"><p>Yes. We support PCB fabrication, SMT/THT assembly, programming, testing, calibration, enclosures, packaging and global shipping through vetted partners.</p></div></div>
+      <div class="faq-item"><button class="faq-q">Which microcontrollers and platforms do you support? <span class="plus">+</span></button><div class="faq-a"><p>STM32, ESP32, Nordic, NXP, TI, Microchip, PIC, AVR, ARM Cortex and Embedded Linux, plus AWS, Azure and Google Cloud on the backend.</p></div></div>
+      <div class="faq-item"><button class="faq-q">Do you provide certification support (CE, FCC)? <span class="plus">+</span></button><div class="faq-a"><p>Yes. We design for compliance from the start and guide you through CE, FCC, RoHS and relevant safety and radio certifications.</p></div></div>
+      <div class="faq-item"><button class="faq-q">Who owns the intellectual property? <span class="plus">+</span></button><div class="faq-a"><p>You do. All designs, source code, schematics and documentation are transferred to you as full IP owner.</p></div></div>
+      <div class="faq-item"><button class="faq-q">Can you take over an existing project? <span class="plus">+</span></button><div class="faq-a"><p>Yes. We frequently rescue and modernise stalled or legacy projects, starting with an audit and a clear recovery roadmap.</p></div></div>
+      <div class="faq-item"><button class="faq-q">What connectivity technologies can you implement? <span class="plus">+</span></button><div class="faq-a"><p>Wi-Fi, BLE, Zigbee, LoRa/LoRaWAN, NB-IoT, LTE-M, 5G, Ethernet, RS-485/Modbus and CAN.</p></div></div>
+      <div class="faq-item"><button class="faq-q">Do you offer edge AI and computer vision? <span class="plus">+</span></button><div class="faq-a"><p>Yes. We deploy TensorFlow Lite and OpenCV models on edge hardware for vision, anomaly detection, predictive maintenance and voice.</p></div></div>
+      <div class="faq-item"><button class="faq-q">How do you handle data security? <span class="plus">+</span></button><div class="faq-a"><p>Secure boot, encrypted storage, TLS/mTLS transport, signed OTA updates and role-based cloud access are standard in our designs.</p></div></div>
+      <div class="faq-item"><button class="faq-q">Can you build the mobile and web apps too? <span class="plus">+</span></button><div class="faq-a"><p>Yes. We build companion apps in Flutter, React Native and native iOS/Android, plus web dashboards in React.</p></div></div>
+      <div class="faq-item"><button class="faq-q">What is your pricing model? <span class="plus">+</span></button><div class="faq-a"><p>Fixed-scope milestones for well-defined work and dedicated-team monthly engagements for evolving products. We provide transparent estimates upfront.</p></div></div>
+      <div class="faq-item"><button class="faq-q">Do you sign NDAs? <span class="plus">+</span></button><div class="faq-a"><p>Always. We're happy to sign your NDA or provide ours before any detailed discussion.</p></div></div>
+      <div class="faq-item"><button class="faq-q">How many devices can your cloud platforms scale to? <span class="plus">+</span></button><div class="faq-a"><p>Our architectures are cloud-native and have managed fleets exceeding 100,000 connected devices with room to scale further.</p></div></div>
+      <div class="faq-item"><button class="faq-q">Do you offer post-launch maintenance? <span class="plus">+</span></button><div class="faq-a"><p>Yes. We provide OTA update pipelines, monitoring, SLAs and lifecycle support after deployment.</p></div></div>
+      <div class="faq-item"><button class="faq-q">Can you build a proof-of-concept quickly? <span class="plus">+</span></button><div class="faq-a"><p>Yes. Using our reference designs and dev kits we can demonstrate a working POC in as little as 2–4 weeks.</p></div></div>
+      <div class="faq-item"><button class="faq-q">Which industries do you have the most experience in? <span class="plus">+</span></button><div class="faq-a"><p>Industrial IoT, smart home, agriculture, healthcare, logistics, energy and smart cities, among 15+ industries served.</p></div></div>
+      <div class="faq-item"><button class="faq-q">Do you help with component sourcing and BOM? <span class="plus">+</span></button><div class="faq-a"><p>Yes. We optimise your BOM for cost and availability and manage sourcing to protect against shortages.</p></div></div>
+      <div class="faq-item"><button class="faq-q">How do we get started? <span class="plus">+</span></button><div class="faq-a"><p>Book a free discovery call or send us your requirements. We'll respond with a scope and estimate within 48 hours.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BLOG ============ -->
+<section id="blog">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Insights</span>
+      <h2>From Our <span class="gradient-text">Engineering Blog</span></h2>
+      <p>Practical guides and trends from the world of embedded and IoT.</p>
+    </div>
+    <div class="grid g-3">
+      <article class="card blog-card reveal"><div class="thumb"><svg viewBox="0 0 400 170" preserveAspectRatio="none"><rect width="400" height="170" fill="url(#bg1)"/><defs><linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2563eb"/><stop offset="1" stop-color="#7c3aed"/></linearGradient></defs><g fill="none" stroke="rgba(255,255,255,.4)" stroke-width="2"><circle cx="200" cy="85" r="30"/><path d="M200 40v-15M200 130v15M155 85h-15M245 85h15"/></g></svg></div><div class="body"><div class="meta">Embedded · 7 min read</div><h3>Getting Started with ESP32</h3><p>Set up your toolchain and blink your first LED on the most popular IoT SoC.</p><a class="read-more" href="#blog">Read article →</a></div></article>
+      <article class="card blog-card reveal" data-delay="1"><div class="thumb"><svg viewBox="0 0 400 170" preserveAspectRatio="none"><rect width="400" height="170" fill="url(#bg1)"/><g fill="none" stroke="rgba(255,255,255,.4)" stroke-width="2"><path d="M120 120V60h50v60M230 120V50h50v70"/></g></svg></div><div class="body"><div class="meta">Hardware · 9 min read</div><h3>STM32 vs ESP32: Which to Choose</h3><p>A practical comparison of performance, power, cost and connectivity.</p><a class="read-more" href="#blog">Read article →</a></div></article>
+      <article class="card blog-card reveal" data-delay="2"><div class="thumb"><svg viewBox="0 0 400 170" preserveAspectRatio="none"><rect width="400" height="170" fill="url(#bg1)"/><g fill="none" stroke="rgba(255,255,255,.4)" stroke-width="2"><circle cx="200" cy="120" r="5" fill="#fff"/><path d="M165 100a50 50 0 0 1 70 0M145 80a80 80 0 0 1 110 0"/></g></svg></div><div class="body"><div class="meta">Connectivity · 6 min read</div><h3>What is LoRaWAN?</h3><p>How long-range, low-power networking enables city-scale IoT.</p><a class="read-more" href="#blog">Read article →</a></div></article>
+      <article class="card blog-card reveal"><div class="thumb"><svg viewBox="0 0 400 170" preserveAspectRatio="none"><rect width="400" height="170" fill="url(#bg1)"/><g fill="none" stroke="rgba(255,255,255,.4)" stroke-width="2"><path d="M80 130h240M120 130V80M180 130V60M240 130V90M300 130V70"/></g></svg></div><div class="body"><div class="meta">Industry · 8 min read</div><h3>Industrial IoT Trends 2026</h3><p>Edge AI, digital twins and predictive maintenance reshaping factories.</p><a class="read-more" href="#blog">Read article →</a></div></article>
+      <article class="card blog-card reveal" data-delay="1"><div class="thumb"><svg viewBox="0 0 400 170" preserveAspectRatio="none"><rect width="400" height="170" fill="url(#bg1)"/><g fill="none" stroke="rgba(255,255,255,.4)" stroke-width="2"><rect x="130" y="55" width="140" height="60" rx="6"/><path d="M150 75h100M150 95h60"/></g></svg></div><div class="body"><div class="meta">Hardware · 11 min read</div><h3>PCB Design Guide for Beginners</h3><p>From schematic to Gerber — avoid the mistakes that kill first spins.</p><a class="read-more" href="#blog">Read article →</a></div></article>
+      <article class="card blog-card reveal" data-delay="2"><div class="thumb"><svg viewBox="0 0 400 170" preserveAspectRatio="none"><rect width="400" height="170" fill="url(#bg1)"/><g fill="none" stroke="rgba(255,255,255,.4)" stroke-width="2"><path d="M160 60l-40 25 40 25M240 60l40 25-40 25M210 50l-20 70"/></g></svg></div><div class="body"><div class="meta">Firmware · 7 min read</div><h3>Firmware Best Practices</h3><p>Structure, testing and OTA strategies for maintainable embedded code.</p><a class="read-more" href="#blog">Read article →</a></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CAREERS ============ -->
+<section id="careers" class="stats">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Join us</span>
+      <h2>Build the Future <span class="gradient-text">With Us</span></h2>
+      <p>We're hiring curious engineers who love turning ideas into hardware.</p>
+    </div>
+    <div class="grid g-2">
+      <div class="card job reveal"><div><h3>Senior Embedded Firmware Engineer</h3><div class="meta-tags"><span class="tag">Full-time</span><span class="tag">Remote / Hybrid</span><span class="tag">RTOS · C/C++</span></div></div><a class="btn btn-primary" data-modal-open="applyModal">Apply</a></div>
+      <div class="card job reveal" data-delay="1"><div><h3>PCB / Hardware Design Engineer</h3><div class="meta-tags"><span class="tag">Full-time</span><span class="tag">On-site</span><span class="tag">Altium · Signal Integrity</span></div></div><a class="btn btn-primary" data-modal-open="applyModal">Apply</a></div>
+      <div class="card job reveal"><div><h3>Cloud / IoT Backend Engineer</h3><div class="meta-tags"><span class="tag">Full-time</span><span class="tag">Remote</span><span class="tag">AWS IoT · Node.js</span></div></div><a class="btn btn-primary" data-modal-open="applyModal">Apply</a></div>
+      <div class="card job reveal" data-delay="1"><div><h3>Embedded Systems Internship</h3><div class="meta-tags"><span class="tag">Internship</span><span class="tag">6 months</span><span class="tag">ESP32 · Python</span></div></div><a class="btn btn-primary" data-modal-open="applyModal">Apply</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA BAND ============ -->
+<section>
+  <div class="container">
+    <div class="cta-band reveal">
+      <h2>Let's Build Your Product</h2>
+      <p>From concept to a device in customers' hands — talk to our engineers and get a clear plan and estimate within 48 hours.</p>
+      <div class="hero-cta" style="justify-content:center">
+        <a href="#contact" class="btn btn-primary btn-lg" data-modal-open="quoteModal">Get Instant Quote</a>
+        <a href="#contact" class="btn btn-ghost btn-lg" data-modal-open="consultModal">Talk to Our Engineers</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Get in touch</span>
+      <h2>Start Your <span class="gradient-text">Project Today</span></h2>
+      <p>Tell us what you're building. We'll get back to you within one business day.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="card reveal">
+        <form data-fake>
+          <div class="field"><label for="c-name">Full Name</label><input id="c-name" type="text" required placeholder="Jane Doe" /></div>
+          <div class="field"><label for="c-email">Email</label><input id="c-email" type="email" required placeholder="jane@company.com" /></div>
+          <div class="field"><label for="c-service">Service Needed</label>
+            <select id="c-service"><option>Embedded / Firmware</option><option>Hardware / PCB Design</option><option>IoT & Cloud</option><option>AI / Edge AI</option><option>Industrial Automation</option><option>Manufacturing</option><option>Full Product Development</option></select>
+          </div>
+          <div class="field"><label for="c-msg">Project Details</label><textarea id="c-msg" rows="4" placeholder="Describe your idea, timeline and goals..."></textarea></div>
+          <button class="btn btn-primary btn-lg" type="submit" style="width:100%">Send Message</button>
+          <div class="form-msg">✓ Thanks! Our team will contact you within one business day.</div>
+        </form>
+      </div>
+      <div class="reveal" data-delay="1">
+        <div class="contact-info-item"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg></span><div><strong>Email</strong><br><a href="mailto:hello@iotwonders.com">hello@iotwonders.com</a></div></div>
+        <div class="contact-info-item"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.6A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg></span><div><strong>Phone</strong><br><a href="tel:+10000000000">+1 (000) 000-0000</a></div></div>
+        <div class="contact-info-item"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span><div><strong>Address</strong><br>Innovation Park, Tech City</div></div>
+        <div class="contact-info-item"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><strong>Business Hours</strong><br>Mon–Fri, 9:00–18:00</div></div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap">
+          <a class="btn btn-primary" href="https://wa.me/10000000000" target="_blank" rel="noopener">WhatsApp Us</a>
+          <button class="btn btn-ghost" id="chatToggle2">Live Chat</button>
+        </div>
+        <div class="map-holder">📍 Google Maps embed placeholder</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <a href="#home" class="logo"><span class="logo-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="3" r="1.4" fill="currentColor"/><circle cx="12" cy="21" r="1.4" fill="currentColor"/><circle cx="3" cy="12" r="1.4" fill="currentColor"/><circle cx="21" cy="12" r="1.4" fill="currentColor"/></svg></span>IoT<span class="gradient-text">Wonders</span></a>
+        <p>Transforming ideas into intelligent products — from concept and PCB to firmware, cloud and manufacturing.</p>
+        <div class="socials">
+          <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5A2.5 2.5 0 1 1 0 3.5a2.5 2.5 0 0 1 4.98 0zM0 8h5v16H0zM7.5 8H12v2.2h.1c.6-1.1 2-2.3 4.2-2.3 4.5 0 5.3 3 5.3 6.8V24h-5v-7.4c0-1.8 0-4-2.5-4s-2.9 1.9-2.9 3.9V24h-5z"/></svg></a>
+          <a href="#" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.9 10.9c.6.1.8-.2.8-.6v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .4.2.7.8.6A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5z"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.4v7A10 10 0 0 0 22 12z"/></svg></a>
+          <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.5a3 3 0 0 0-2.1-2.1C19 5 12 5 12 5s-7 0-8.9.4A3 3 0 0 0 1 7.5 31 31 0 0 0 .6 12 31 31 0 0 0 1 16.5a3 3 0 0 0 2.1 2.1C5 19 12 19 12 19s7 0 8.9-.4a3 3 0 0 0 2.1-2.1A31 31 0 0 0 23.4 12 31 31 0 0 0 23 7.5zM9.8 15.3V8.7l5.7 3.3z"/></svg></a>
+        </div>
+      </div>
+      <div><h4>Services</h4><a href="#services">Embedded Systems</a><a href="#services">PCB Design</a><a href="#services">Firmware</a><a href="#services">IoT & Cloud</a><a href="#services">AI Solutions</a><a href="#services">Manufacturing</a></div>
+      <div><h4>Technologies</h4><a href="#technologies">ESP32</a><a href="#technologies">STM32</a><a href="#technologies">LoRaWAN</a><a href="#technologies">AWS IoT</a><a href="#technologies">Edge AI</a><a href="#technologies">BLE</a></div>
+      <div><h4>Company</h4><a href="#about">About Us</a><a href="#portfolio">Portfolio</a><a href="#process">Process</a><a href="#blog">Blog</a><a href="#careers">Careers</a><a href="#contact">Contact</a></div>
+      <div>
+        <h4>Newsletter</h4>
+        <p style="color:var(--muted);font-size:.9rem">Get IoT insights and updates monthly.</p>
+        <form class="newsletter" data-fake>
+          <input type="email" placeholder="Your email" aria-label="Email" required />
+          <button class="btn btn-primary" type="submit">Join</button>
+        </form>
+        <div class="form-msg">✓ Subscribed! Welcome aboard.</div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> IoTWonders. All rights reserved.</span>
+      <div class="links">
+        <a href="#">Privacy Policy</a><a href="#">Terms of Service</a><a href="#">Cookie Policy</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ FLOATING BUTTONS ============ -->
+<div class="fabs">
+  <button class="fab quote" data-modal-open="quoteModal" aria-label="Get quote"><span class="tip">Get Instant Quote</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h4"/></svg></button>
+  <a class="fab wa" href="https://wa.me/10000000000" target="_blank" rel="noopener" aria-label="WhatsApp"><span class="tip">Chat on WhatsApp</span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15l-1.4 5 5.2-1.4A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20zm4.4-6c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.5.1-.6.8-.8 1-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.2-.4.2-.4.6-1.2a.4.4 0 0 0 0-.4c0-.1-.5-1.3-.7-1.7s-.4-.4-.5-.4h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1 4.9 4.9 0 0 0 1 2.6 11 11 0 0 0 4.3 3.8c1.6.7 2.2.7 3 .6a2.5 2.5 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .1-1.2c0-.1-.2-.2-.5-.3z"/></svg></a>
+  <button class="fab top" aria-label="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'})"><span class="tip">Back to top</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m18 15-6-6-6 6"/></svg></button>
+</div>
+
+<!-- Chat toggle button -->
+<button class="fab quote" id="chatToggle" style="position:fixed;left:20px;bottom:22px;z-index:700" aria-label="Live chat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.4 8.4 0 0 1-8.5 8.5 8.5 8.5 0 0 1-3.7-.8L3 21l1.8-5.5A8.4 8.4 0 0 1 4 11.5 8.5 8.5 0 0 1 12.5 3 8.4 8.4 0 0 1 21 11.5z"/></svg></button>
+
+<!-- Chat panel -->
+<div class="chat-panel" id="chatPanel">
+  <div class="chat-head"><strong>IoTWonders Assistant</strong><button id="chatClose" style="margin-left:auto;background:none;border:none;color:#fff;cursor:pointer">✕</button></div>
+  <div class="chat-body" id="chatBody"><div class="bubble bot">👋 Hi! I'm the IoTWonders assistant. How can I help with your product idea today?</div></div>
+  <form class="chat-input" id="chatForm"><input id="chatInput" placeholder="Type a message..." autocomplete="off" /><button class="btn btn-primary" type="submit">→</button></form>
+</div>
+
+<!-- ============ MODALS ============ -->
+<div class="modal-overlay" id="quoteModal">
+  <div class="modal">
+    <button class="modal-close" data-modal-close aria-label="Close">✕</button>
+    <h3>Get an Instant Estimate</h3>
+    <p>Answer three quick questions for an indicative budget range.</p>
+    <form id="calcForm">
+      <div class="field"><label for="calcType">Project Type</label>
+        <select id="calcType"><option value="8000">Firmware only</option><option value="15000">Hardware + PCB</option><option value="30000">Full IoT product</option><option value="45000">Product + Manufacturing</option></select>
+      </div>
+      <div class="field"><label for="calcComplexity">Complexity</label>
+        <select id="calcComplexity"><option value="1">Simple</option><option value="2">Moderate</option><option value="3.5">Complex</option></select>
+      </div>
+      <div class="field"><label for="calcQty">Estimated Units (year 1)</label><input id="calcQty" type="number" value="500" min="1" /></div>
+      <button class="btn btn-primary btn-lg" type="submit" style="width:100%">Calculate Estimate</button>
+    </form>
+    <div class="calc-out" id="calcOut" style="display:none"></div>
+  </div>
+</div>
+
+<div class="modal-overlay" id="consultModal">
+  <div class="modal">
+    <button class="modal-close" data-modal-close aria-label="Close">✕</button>
+    <h3>Schedule a Consultation</h3>
+    <p>Book a free 30-minute discovery call with our engineers.</p>
+    <form data-fake>
+      <div class="field"><label for="cs-name">Name</label><input id="cs-name" type="text" required /></div>
+      <div class="field"><label for="cs-email">Email</label><input id="cs-email" type="email" required /></div>
+      <div class="field"><label for="cs-date">Preferred Date</label><input id="cs-date" type="date" /></div>
+      <button class="btn btn-primary btn-lg" type="submit" style="width:100%">Book Discovery Call</button>
+      <div class="form-msg">✓ Request received! We'll confirm your slot by email.</div>
+    </form>
+  </div>
+</div>
+
+<div class="modal-overlay" id="applyModal">
+  <div class="modal">
+    <button class="modal-close" data-modal-close aria-label="Close">✕</button>
+    <h3>Apply to IoTWonders</h3>
+    <p>Send us your details and we'll be in touch about open roles.</p>
+    <form data-fake>
+      <div class="field"><label for="a-name">Full Name</label><input id="a-name" type="text" required /></div>
+      <div class="field"><label for="a-email">Email</label><input id="a-email" type="email" required /></div>
+      <div class="field"><label for="a-link">Portfolio / LinkedIn / Resume URL</label><input id="a-link" type="url" placeholder="https://" /></div>
+      <button class="btn btn-primary btn-lg" type="submit" style="width:100%">Submit Application</button>
+      <div class="form-msg">✓ Application received! Thank you for your interest.</div>
+    </form>
+  </div>
+</div>
+
+<div class="modal-overlay" id="searchModal">
+  <div class="modal">
+    <button class="modal-close" data-modal-close aria-label="Close">✕</button>
+    <h3>Search</h3>
+    <div class="field"><input id="searchInput" type="text" placeholder="Search sections..." autocomplete="off" /></div>
+    <div id="searchResults"></div>
+  </div>
+</div>
+
+<div class="modal-overlay" id="newsletterModal">
+  <div class="modal">
+    <button class="modal-close" data-modal-close aria-label="Close">✕</button>
+    <h3>Stay Ahead in IoT 🚀</h3>
+    <p>Join 5,000+ engineers getting our monthly insights on embedded, IoT and edge AI.</p>
+    <form data-fake>
+      <div class="field"><input type="email" placeholder="your@email.com" required /></div>
+      <button class="btn btn-primary btn-lg" type="submit" style="width:100%">Subscribe Free</button>
+      <div class="form-msg">✓ You're in! Check your inbox to confirm.</div>
+    </form>
+  </div>
+</div>
+
+<!-- ============ COOKIE BANNER ============ -->
+<div class="cookie" id="cookie">
+  <p>🍪 We use cookies to enhance your experience and analyse traffic. See our <a href="#" style="color:var(--blue);font-weight:600">Cookie Policy</a>.</p>
+  <div class="row">
+    <button class="btn btn-primary" data-cookie="accepted" style="flex:1">Accept</button>
+    <button class="btn btn-ghost" data-cookie="declined" style="flex:1">Decline</button>
+  </div>
+</div>
+
+<script>
+  // wire the secondary live-chat button
+  document.getElementById('chatToggle2')?.addEventListener('click', () => document.getElementById('chatPanel')?.classList.add('open'));
+</script>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

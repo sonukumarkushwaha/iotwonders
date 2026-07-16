@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Coming Soon | IoTWonders</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%237c3aed'/%3E%3C/svg%3E" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <style>
+    .center-page { min-height: 100vh; display: grid; place-items: center; text-align: center; padding: 40px 20px; position: relative; overflow: hidden; }
+    .center-page::before { content:""; position:absolute; inset:0; background: radial-gradient(600px 400px at 30% 20%, rgba(37,99,235,.16), transparent 60%), radial-gradient(600px 400px at 70% 80%, rgba(124,58,237,.16), transparent 60%); }
+    .center-page .inner { max-width: 560px; position: relative; z-index: 1; }
+    .center-page h1 { font-size: clamp(2.2rem, 6vw, 3.6rem); margin: 16px 0; }
+    .center-page p { color: var(--muted); font-size: 1.1rem; margin-bottom: 28px; }
+    .countdown { display:flex; gap:16px; justify-content:center; margin-bottom: 32px; }
+    .cd { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 18px 20px; min-width: 84px; box-shadow: var(--shadow); }
+    .cd b { display:block; font-size: 2rem; font-weight: 800; }
+    .cd span { color: var(--muted); font-size: .8rem; text-transform: uppercase; letter-spacing: .1em; }
+    .join { display:flex; gap:8px; max-width: 400px; margin: 0 auto; }
+    .join input { flex:1; padding: 13px 15px; border-radius: 12px; border: 1px solid var(--line); background: var(--bg); color: var(--text); }
+  </style>
+</head>
+<body>
+  <div class="center-page">
+    <div class="inner">
+      <span class="eyebrow">Launching soon</span>
+      <h1>Something <span class="gradient-text">Wonderful</span> is Coming</h1>
+      <p>Our new client portal and project tracker are almost ready. Be the first to know when we go live.</p>
+      <div class="countdown" id="countdown">
+        <div class="cd"><b data-cd="d">14</b><span>Days</span></div>
+        <div class="cd"><b data-cd="h">06</b><span>Hours</span></div>
+        <div class="cd"><b data-cd="m">32</b><span>Mins</span></div>
+        <div class="cd"><b data-cd="s">10</b><span>Secs</span></div>
+      </div>
+      <form class="join" data-fake>
+        <input type="email" placeholder="Enter your email" required />
+        <button class="btn btn-primary" type="submit">Notify Me</button>
+      </form>
+      <div class="form-msg" style="max-width:400px;margin:14px auto 0">✓ Thanks! We'll let you know the moment we launch.</div>
+    </div>
+  </div>
+  <script>
+    // Simple visual countdown (target 14 days from load)
+    const target = Date.now() + 14 * 864e5 + 6 * 36e5;
+    function tick() {
+      let diff = Math.max(0, target - Date.now());
+      const d = Math.floor(diff / 864e5); diff -= d * 864e5;
+      const h = Math.floor(diff / 36e5); diff -= h * 36e5;
+      const m = Math.floor(diff / 6e4); diff -= m * 6e4;
+      const s = Math.floor(diff / 1e3);
+      const set = (k, v) => { const el = document.querySelector(`[data-cd="${k}"]`); if (el) el.textContent = String(v).padStart(2, '0'); };
+      set('d', d); set('h', h); set('m', m); set('s', s);
+    }
+    tick(); setInterval(tick, 1000);
+  </script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
